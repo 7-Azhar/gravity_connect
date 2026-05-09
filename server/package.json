@@ -1,0 +1,23 @@
+{
+  "name": "gravity-server",
+  "version": "1.0.0",
+  "description": "RemotePC Control Server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "keysender": "^2.4.0",
+    "qrcode-terminal": "^0.12.0",
+    "robotjs": "^0.6.0",
+    "socket.io": "^4.8.1",
+    "vigemclient": "^1.5.3"
+  }
+}
